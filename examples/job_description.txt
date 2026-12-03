@@ -1,0 +1,6 @@
+Junior Backend Engineer (fictional)
+Required: Python or Go, SQL, data structures, REST APIs.
+Preferred: Docker, Git, distributed systems.
+Education: bachelor's degree in computer science or related subject (completed or in progress).
+Responsibilities: build APIs, write tests, document services, participate in code review.
+No minimum years of experience specified.

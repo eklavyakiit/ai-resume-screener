@@ -1,0 +1,50 @@
+{
+  "job": {
+    "role": "Junior Backend Engineer",
+    "required_skills": [
+      "Python or Go",
+      "SQL",
+      "data structures",
+      "REST APIs"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Git",
+      "distributed systems"
+    ],
+    "minimum_experience": null,
+    "education_requirements": [
+      "Bachelor's degree in computer science or related subject, completed or in progress"
+    ],
+    "responsibilities": [
+      "Build APIs",
+      "Write tests",
+      "Document services",
+      "Participate in code review"
+    ]
+  },
+  "results": [
+    {
+      "file": "synthetic_candidate.docx",
+      "score": 78,
+      "details": {
+        "matching_skills": [
+          "Go",
+          "SQL",
+          "REST APIs",
+          "Git"
+        ],
+        "missing_important_skills": [
+          "Data structures not documented"
+        ],
+        "experience_requirement": "Not specified",
+        "education_evidence": "Computer science degree in progress",
+        "evidence": [
+          "Built fictional Go REST API backed by SQL"
+        ],
+        "verdict": "Several requirements are documented; review data structures evidence manually."
+      }
+    }
+  ],
+  "errors": []
+}

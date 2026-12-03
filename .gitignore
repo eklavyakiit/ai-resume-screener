@@ -1,0 +1,28 @@
+# Secrets (all directory levels)
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+*.pem
+*.key
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+# Private candidate information
+resumes/*
+!resumes/.gitkeep
+outputs/*
+!outputs/.gitkeep
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
